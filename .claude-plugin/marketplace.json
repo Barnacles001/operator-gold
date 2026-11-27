@@ -1,0 +1,5 @@
+{
+  "name": "operator-gold",
+  "owner": { "name": "Barnacles001" },
+  "plugins": [{ "name": "operator-gold", "source": "./" }]
+}
